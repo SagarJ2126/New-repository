@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Login</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+    body {
+      min-height: 100vh;
+      background: linear-gradient(120deg, #2196f3, #3f51b5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: #fff;
+      transition: background 1s;
+    }
+    h1 { margin-bottom: 25px; }
+    .form-card {
+      background: rgba(255,255,255,0.12);
+      padding: 40px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    input, button {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    button {
+      background: #fff;
+      color: #3f51b5;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    button:hover {
+      background: #3f51b5;
+      color: #fff;
+      transform: scale(1.05);
+    }
+    @media (max-width: 480px) { .form-card { padding: 25px; } }
+  </style>
+</head>
+
+<body>
+  <h1>Teacher/Admin Login</h1>
+
+  <form id="teacherLoginForm" class="form-card">
+    <input type="email" placeholder="Admin Email" required>
+    <input type="password" placeholder="Password" required>
+    <button type="submit">Login</button>
+  </form>
+
+  <script>
+    document.getElementById("teacherLoginForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      alert("Admin Login Successful! Redirecting...");
+      window.location.href = "attendance.html";
+    });
+  </script>
+</body>
+</html>
