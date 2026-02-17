@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>MIS Duplicate</title>
+</head>
+<body>
+  <style>
+  body{
+    background-color:rgb(251,252,255);
+  }
+  #welcome{
+    font-size:25px;
+    font-weight:bold;
+  }
+  #skyblueBG{
+    background-color:rgb(54,133,190);
+    color:white;
+  }
+  img{
+    margin-left:10px;
+    margin-top:10px;
+    border:1px solid rgb(88,118,139);
+  }
+  #Login{
+    border:2.7px solid rgb(54,133,190);
+    margin:15px 40px 20px 40px;
+    border-radius:10px;
+    padding:10px,45px,35px,25px;
+    line-height:1.2em;
+    background-color:white;
+    box-shadow:3px 3px 7px 3px grey;
+  }
+  #inBox{
+    color:rgb(54,133,190);
+    font-size:25px;
+    line-height:2em;
+    font-weight:bold;
+  }
+  #submit{
+    background-color:rgb(54,133,190);
+    border-radius:15px;
+  }
+  button{
+    color:white;
+    font-weight:bold;
+    background-color:rgb(54,133,190);
+    border:1px solid rgb(54,133,190);
+    line-height:2em;
+  }
+  #bottomline{
+    color:white;
+    background-color:rgb(88,118,139);
+  }
+  input{
+    padding:1px;
+    margin-left:30px;
+    width:230px;
+  }
+  b{
+    margin-left:30px;
+  }
+  #Secondlast{
+    font-weight:bold;
+    margin-top:70px;
+    background-color:white;
+    line-height:1.1em;
+    font-size:14px;
+    text-align:center;
+  }
+  #design{
+    color:rgb(54,133,190);
+  }
+  #capfill{
+    margin-left:30px;
+    height:30px;
+    width:75px;
+    font-size:20px;
+  }
+  a{
+    text-decoration:none;
+    color:rgb(54,133,190);
+  }
+  #refresh{
+    font-size:27px;
+    margin-left:20px;
+    line-height:1em;
+    background:darkorange;
+  }
+  #captcha{
+    margin-left:30px;
+    padding:10px;
+    border:1px solid black;
+    font-weight:bold;
+    font-size:23px;
+  }
+  #time{
+    text-align:center;
+  }
+  </style>
+  <form action="http://NsnhlMxFW6526da:SW7DKLJm4tO3S0g@localhost:40995/storage/emulated/0/login%20successful.html">
+    <center>
+    <div id="skyblueBG">
+    <img src="https://geca.ac.in/images/logoacsn.png" alt="image unabailable"
+      width="35" height="35">Government College of Engineering,
+      Chh.Sambhajinagar
+    </div>
+    </center>
+    <center>
+    <lable id="welcome">Welcome to MIS GECA</label>
+    </center>
+    <div id="Login">
+      <center id="inBox">
+      <label>Login</label>
+      </center>
+      <b style="color:rgb(20,100,170);">Username</b><br>
+    <input type="username"required><br>
+      <br>
+      <b style="color:rgb(20,100,170);">Password</b><br>
+      <input type="password"required><br>
+      <br>
+      <input type="text" id="capfill"><br>
+      <br>
+      <span id="captcha"></span> <button onclick="setCaptcha()" id="refresh">🔁</button>
+      <br>
+      <br>
+      <center id="submit">
+      <button type="submit" id="btn">Login</button>
+      </center>
+      <br>
+      <center>
+      <a href="">Forgot Password❓</a><br>
+        <br>
+      </center>
+    </div>
+    <span id="time" style="color:rgb(10,100,240);"></span>
+    <div id="Secondlast">Designed and Developed By:<span id="design">Mastersoft Nagpur</span> Copyright &copy<br>2020.All rights reserved.</div><br>
+      <div id="bottomline">
+      <center>
+      Site Compatible with <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Internet_Explorer_10%2B11_logo.svg/300px-Internet_Explorer_10%2B11_logo.svg.png" width="20px" height="20px">Internet Explorer 10+,<br>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/240px-Google_Chrome_icon_%28February_2022%29.svg.png" width="20px" height="20px">Google Chrome 70+,
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/250px-Firefox_logo%2C_2019.svg.png" width="20px" height="20px">Firefox 65+
+      </center> 
+      </div>
+  </form>
+  <script>
+  function time1(){
+    let dt=new Date();
+    let nowtime=document.getElementById('time').innerHTML=dt;
+  }setInterval(time1,1000);
+  </script>
+  <script>
+    function generateRandomString(length) {
+      const chars='abcdefghijklmnopqrstuvwxyz0123456789';
+      let result = '';
+      for (let i = 0; i < length; i++) {
+        const randomIndex = Math.floor(Math.random() * chars.length);
+        result += chars[randomIndex];
+      }
+      return result;
+    }
+  function setCaptcha(){
+    document.getElementById("captcha").textContent = generateRandomString(5);
+  }
+  setCaptcha();
+  </script>
+</body>
+</html>
